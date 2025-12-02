@@ -1,0 +1,66 @@
+name: ggspace_clean
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: "^3.9.2"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  shared_preferences: ^2.2.3
+
+  # Firebase
+  firebase_core: ^2.32.0
+  firebase_auth: ^4.20.0
+  cloud_firestore: ^4.17.5
+  firebase_storage: ^11.6.0
+
+  # Google Sign-In
+  google_sign_in: ^6.2.2
+
+  # Icons / utilities
+  cupertino_icons: ^1.0.8
+  lucide_icons: ^0.257.0
+
+  # Media / helpers
+  image_picker: ^0.8.7
+  uuid: ^3.0.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  flutter_launcher_icons: ^0.14.4   # <-- moved here
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/icons/app_icon.png  # ← ADD THIS
+
+
+  fonts:
+    - family: Teko
+      fonts:
+        - asset: assets/fonts/Teko-Regular.ttf
+        - asset: assets/fonts/Teko-SemiBold.ttf
+        - asset: assets/fonts/Teko-Bold.ttf
+
+    - family: Inter
+      fonts:
+        - asset: assets/fonts/Inter-Regular.ttf
+        - asset: assets/fonts/Inter-Medium.ttf
+        - asset: assets/fonts/Inter-SemiBold.ttf
+
+# ---- App Icon Generator ----
+flutter_icons:
+  android: true
+  ios: true
+  image_path: "assets/icons/app_icon.png"        # <--- USE A PROPER SQUARE PNG HERE
+  adaptive_icon_background: "#0E0E10"
+  adaptive_icon_foreground: "assets/icons/app_icon.png"
